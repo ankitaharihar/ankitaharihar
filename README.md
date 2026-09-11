@@ -44,13 +44,7 @@ A beginner-friendly platform covering HTML, CSS, Git, Linux, SEO, and CI/CD basi
 
 ---
 
-## 📊 GitHub Stats.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ankitaharihar&theme=tokyonight" />
-</p>
-
----
 
 <!-- Footer Animation -->
 <p align="center">
