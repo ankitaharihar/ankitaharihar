@@ -1,0 +1,31 @@
+# Turns the contribution graph into arcade games (Pac-Man, Galaga, Bomberman)
+# and saves the SVGs to the "output" branch. The profile README shows them from there.
+# Runs every day, on demand, and when the README changes.
+name: Arcade
+
+on:
+  schedule:
+    - cron: "37 18 * * *" # every day at 00:07 IST
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # needed to push the SVGs to the output branch
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman,galaga,bomberman"
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
