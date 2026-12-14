@@ -60,24 +60,7 @@ Upload several PDFs and ask questions. Answers come **only from the documents**,
 - ✍️ Writing about LangChain and AI on [Medium](https://medium.com/@AnkitaHarihar)
  
 ---
-## 🕹️ My contributions, as arcade games
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ankitaharihar/ankitaharihar/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ankitaharihar/ankitaharihar/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/ankitaharihar/ankitaharihar/output/pacman-contribution-graph.svg" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ankitaharihar/ankitaharihar/output/galaga-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ankitaharihar/ankitaharihar/output/galaga-contribution-graph.svg" />
-  <img alt="A Galaga spaceship shooting my GitHub contribution graph" src="https://raw.githubusercontent.com/ankitaharihar/ankitaharihar/output/galaga-contribution-graph.svg" />
-</picture>
-
----
-
  
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFAA,100:00BFFF&height=100&section=footer" alt="" />
 </p>
- 
